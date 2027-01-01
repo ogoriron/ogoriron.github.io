@@ -3,7 +3,7 @@ title: 2020年代の韓国の割り勘
 tags: 各国の割り勘 韓国の割り勘
 ---
 {% if nil %} [開く](
-https://ogoriron.github.io/posts/2025-01-01-oubei-warikan/
+https://ogoriron.github.io/posts/2025-01-01-kankoku-warikan/
 ) {% endif %}
 
 韓国でも、古き日本やほかのアジアと同じく、年上や男が奢る風潮があったが、割り勘は特に若年層にかなり定着した。職場でも上司が奢ることが減り、男女間でもだいぶ割り勘が増えた。
