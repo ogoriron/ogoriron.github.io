@@ -3,7 +3,7 @@ title: 2020年代の英米の割り勘
 tags: 各国の割り勘
 ---
 {% if nil %} [開く](
-https://ogoriron.github.io/posts/1931-03-04-%E8%AA%AD%E5%A3%B2%E6%96%B0%E8%81%9E/
+https://ogoriron.github.io/posts/2025-01-01-oubei-warikan/
 ) {% endif %}
 
 日本だけでなくアメリカやイギリスでも割り勘が増えてきたようだ。
