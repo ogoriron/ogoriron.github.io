@@ -1,27 +1,19 @@
 ---
-title: 2020年代の英米の割り勘
-tags: 各国の割り勘
+title: 2020年代の韓国の割り勘
+tags: 各国の割り勘 韓国の割り勘
 ---
 {% if nil %} [開く](
 https://ogoriron.github.io/posts/2025-01-01-oubei-warikan/
 ) {% endif %}
 
-日本だけでなくアメリカやイギリスでも割り勘が増えてきたようだ。
+韓国でも、古き日本やほかのアジアと同じく、年上や男が奢る風潮があったが、割り勘は特に若年層にかなり定着した。職場でも上司が奢ることが減り、男女間でもだいぶ割り勘が増えた。
 
-1万7000人の未婚の男女での調査でも、半数のアメリカ人男性が、財布を出さない女とはデートをやめるとしている。女の40%が強引に奢ってほしい一方、39%は割り勘に応じてほしいようで平等意識も拮抗している。
+韓国人で、恋人同士で割り勘をよくする人の率（2022年、2個目の表の画像）
+* 39% 18-29歳
+* 32% 30-39 歳
+* 17% 40-49 歳
+* 4% 50-59 歳
+{{ site.p.cite }}イ・ソヨン「[[星乱リサーチ]ダッチフェイについてどう思いますか？](https://hrcopinion.co.kr/ja/archives/20948)」（韓国リサーチ、2022年01月21日）{{ site.p.endcite }}
 
-{{ site.p.cite }}
-長野慶太「[デート代はどっちが払う？　割り勘問題から考察する男女の駆け引き ](https://forbesjapan.com/articles/detail/25486)」（Forbes JAPAN、2019年02月15日）{{ site.p.endcite }}
-
-デート代が高額になってきており、2026年のアメリカの女性の52％は、男性から割り勘を提案されることを期待しているとのこと。韓国と似ているのでは。非常に生活費が高騰してきて男が奢れとか言ってられなくなってきたのでは。
-
-{{ site.p.cite }}Doug Melville「[デート代が平均4万円に、「デートフレーション」の問題と意外な変化 米国](https://forbesjapan.com/articles/detail/98156)」（Forbes JAPAN、2026年05月30日）{{ site.p.endcite }}
-
-イギリス 初デートは？
-* 40% 男が奢るべき
-* 58% 割り勘
-* 2% 女が奢るべき
-
-これも炎上があってからの話題のようだが。各国で議論が起きている。
-{{ site.p.cite }}Eleanor Dye, "[Influencer BambiDoesBeauty divides opinion by claiming 'men should pay on the first date' because of how much money women spend on make-up](https://www.dailymail.com/lifestyle/article-13210345/influencer-tiktok-bill-date-men-paying.html)", Daily Mail, 2024年3月19日{{ site.p.endcite }}
+さらに2025年以降の経済状況の悪化はこれに拍車をかけてきた。
 
