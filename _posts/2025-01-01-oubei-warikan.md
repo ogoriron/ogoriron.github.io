@@ -18,9 +18,9 @@ https://ogoriron.github.io/posts/1931-03-04-%E8%AA%AD%E5%A3%B2%E6%96%B0%E8%81%9E
 {{ site.p.cite }}Doug Melville「[デート代が平均4万円に、「デートフレーション」の問題と意外な変化 米国](https://forbesjapan.com/articles/detail/98156)」（Forbes JAPAN、2026年05月30日）{{ site.p.endcite }}
 
 イギリス 初デートは？
-・40% 男が奢るべき
-・58% 割り勘
-・2% 女が奢るべき
+* 40% 男が奢るべき
+* 58% 割り勘
+* 2% 女が奢るべき
 
 これも炎上があってからの話題のようだが。各国で議論が起きている。
 {{ site.p.cite }}Eleanor Dye, "[Influencer BambiDoesBeauty divides opinion by claiming 'men should pay on the first date' because of how much money women spend on make-up](https://www.dailymail.com/lifestyle/article-13210345/influencer-tiktok-bill-date-men-paying.html)", Daily Mail, 2024年3月19日{{ site.p.endcite }}
