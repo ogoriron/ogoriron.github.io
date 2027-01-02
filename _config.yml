@@ -24,6 +24,7 @@ defaults:
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
+  google_site_verification: -OfXP4bngaJ9IFTVN2R_ueQNM9LvtApKMvYb4SDTItQ
 
 # 独自キーワード: {{ site.p.cite }}
 p:
