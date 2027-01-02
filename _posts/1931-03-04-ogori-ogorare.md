@@ -3,7 +3,7 @@ title: 1931年の奢り奢られ
 tags: 奢り奢られ
 ---
 {% if nil %} [開く](
-https://ogoriron.github.io/posts/1931-03-04-%E8%AA%AD%E5%A3%B2%E6%96%B0%E8%81%9E/
+https://ogoriron.github.io/posts/1931-03-04-ogori-ogorare/
 ) {% endif %}
 
 読売新聞の記事で、{{ site.time | date: "%Y" | minus: 1931 }}年前の昭和初期の奢り奢られ。
