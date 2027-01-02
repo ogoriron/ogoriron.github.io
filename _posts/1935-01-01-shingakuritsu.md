@@ -3,7 +3,7 @@ title: 1935年の進学率
 tags: 進学率
 ---
 {% if nil %} [開く](
-https://ogoriron.github.io/posts/1935-01-01-%E5%B1%B1%E6%A2%A8%E8%8B%B1%E5%92%8C%E5%A4%A7%E5%AD%A6%E7%B4%80%E8%A6%81/
+https://ogoriron.github.io/posts/1935-01-01-shingakuritsu/
 ) {% endif %}
 
 **1935年の進学率 (昭和10年)**
