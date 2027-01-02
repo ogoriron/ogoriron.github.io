@@ -3,7 +3,7 @@ title: 1875年から戦前の進学率
 tags: 進学率
 ---
 {% if nil %} [開く](
-https://ogoriron.github.io/posts/1875-01-01-%E9%80%B2%E5%AD%A6%E7%8E%87/
+https://ogoriron.github.io/posts/1875-01-01-shingakuritsu/
 ) {% endif %}
 
 **江戸時代から寺子屋**があり、読み書きができる人は多かった。**明治時代の1877年から**、**学校の制度**が整いはじめる。
