@@ -4,7 +4,7 @@ tags: 統計支払い男女
 chartjs: true
 ---
 {% if nil %} [開く](
-https://ogoriron.github.io/posts/1959-01-01-%E5%A9%A6%E4%BA%BA%E7%94%9F%E6%B4%BB/
+https://ogoriron.github.io/posts/1959-01-01-danjo-shiharai/
 ) {% endif %}
 
 **1959年・デートの費用は主にどちらが持つか（独身/男20-30歳/全国1000人）**
