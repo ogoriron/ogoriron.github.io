@@ -4,7 +4,7 @@ tags: 奢り奢られ
 chartjs: true
 ---
 {% if nil %} [開く](
-https://ogoriron.github.io/posts/1967-03-05-%E8%AA%AD%E5%A3%B2%E6%96%B0%E8%81%9E/
+https://ogoriron.github.io/posts/1967-03-05-ogori-ogorare/
 ) {% endif %}
 
 読売新聞の記事で、{{ site.time | date: "%Y" | minus: 1967 }}年前の**昭和の中ばの奢り奢られ**。東京の**高校生**に聞いてますね。すでに**割り勘への言及が増えてきた時代に**、友達間のリアルな奢り奢られ論は貴重です。割り勘に**賛成する人は2割**しかいなかった。
