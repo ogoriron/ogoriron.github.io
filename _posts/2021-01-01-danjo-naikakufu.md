@@ -4,7 +4,7 @@ tags: 統計支払い男女
 chartjs: true
 ---
 {% if nil %} [開く](
-https://ogoriron.github.io/posts/2021-01-01-danjo-shiharai/
+https://ogoriron.github.io/posts/2021-01-01-danjo-naikakufu/
 ) {% endif %}
 
 内閣府が2021年と2022年に2回の調査。1万人規模の統計で注目度が高い。男女同権社会のため、性別による思い込みを減らすのが目的。バブル期に青年時代を過ごした、熟年の男に男が食事代を支払うという傾向が強い。女の方が比率が男ほど高くなく、また熟年層では比較的思い込みが少ない。
